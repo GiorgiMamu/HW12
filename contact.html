@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <h1>MyWebsite</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">მთავარი</a></li>
+            <li><a href="hobby.html">ჰობი</a></li>
+            <li><a href="contact.html" class="active">კონტაქტი</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="contact-container">
+        <div class="contact-info">
+            <h3>საკონტაქტო ინფორმაცია</h3>
+
+            <div class="contact-detail">
+                <strong>მისამართი:</strong>
+                <span>თბილისი, საქართველო, 2839220</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>ტელეფონი:</strong>
+                <span>+995 555 123 456</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>ქვეყანა:</strong>
+                <span>საქართველო</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>ელ-ფოსტა:</strong>
+                <span>info@mywebsite.ge</span>
+            </div>
+
+            <div class="contact-detail">
+                <strong>ვებსაიტი:</strong>
+                <span>www.mywebsite.ge</span>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>დაგვიკავშირდით</h3>
+
+            <form action="#" method="post">
+                <div class="form-item">
+                    <label for="name">სახელი:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-item">
+                    <label for="email">ელ-ფოსტა:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-item">
+                    <label for="subject">თემა:</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+
+                <div class="form-item">
+                    <label for="message">შეტყობინება:</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="დაწერეთ თქვენი შეტყობინება აქ..."></textarea>
+                </div>
+
+                <div class="form-item">
+                    <button type="submit" class="submit-button">გაგზავნა</button>
+                </div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <div class="footer-logo">
+                <h4>MyWebsite</h4>
+            </div>
+            <p>ჩვენი ვებსაიტი</p>
+        </div>
+        <div class="footer-section">
+            <h4>FAQ</h4>
+            <p>ხშირად დასმული კითხვები</p>
+        </div>
+        <div class="footer-section">
+            <h4>ვაკანსიები</h4>
+            <p>შემოგვიერთდით</p>
+        </div>
+        <div class="footer-section">
+            <h4>სოციალური ქსელები</h4>
+            <div class="social-icons">
+                <span class="social-icon facebook">📘</span>
+                <span class="social-icon instagram">📷</span>
+                <span class="social-icon twitter">🐦</span>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
